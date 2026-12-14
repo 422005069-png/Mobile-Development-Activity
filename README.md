@@ -1,7 +1,7 @@
 # Week 7 Lab – Dart Fundamentals
 
-Name: [Your full name]  
-Section: [Your section]
+Name: Francisco, Christian Angelo M.   
+Section: 3.7
 
 ## Files
 - `campus_brew_receipt.dart` – Campus Brew receipt program (Parts 2–8)
